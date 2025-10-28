@@ -1,0 +1,152 @@
+{
+  "mappings": [
+    {
+      "role": "admin_verity",
+      "modules": [
+        "infra_hub",
+        "ai_governance",
+        "gen_bi"
+      ],
+      "ui_view_permission_groups": [
+        "aiservices_view", "architect_edit"],
+      "api_permission_groups": [       
+        "workspace_edit_verity",
+        "usermanagement_view",
+        "dashboard_view",
+        "projectmngt_edit"
+      ]
+    },
+    {
+      "role": "org_admin",
+      "modules": [
+        "gen_ai_studio",
+        "infra_hub",
+        "gen_bi",
+        "ai_governance",
+        "verity",
+        "agentic_ai"
+      ],
+      "ui_view_permission_groups": [
+        "aiservices_view"
+      ],
+      "api_permission_groups": [
+        "projectmngt_view",
+        "projectmngt_edit"
+      ]
+    },
+    {
+      "role": "qa",
+      "modules": [
+        "gen_ai_studio",
+        "infra_hub",
+        "gen_bi",
+        "ai_governance",
+        "verity",
+        "agentic_ai"
+      ],
+      "ui_view_permission_groups": [
+        "project"
+      ],
+      "api_permission_groups": [
+        "projectmngt_view"
+      ]
+    },
+    {
+      "role": "ai_developer",
+      "modules": [
+        "gen_ai_studio",
+        "infra_hub",
+        "gen_bi",
+        "ai_governance",
+        "verity",
+        "agentic_ai"
+      ],
+      "ui_view_permission_groups": [
+        "project",
+        "admin"
+      ],
+      "api_permission_groups": [
+        "workspace_view",
+        "projectmngt_view"
+      ]
+    },
+    {
+      "role": "ai_architect",
+      "modules": [
+        "gen_ai_studio",
+        "infra_hub",
+        "gen_bi",
+        "ai_governance",
+        "verity",
+        "agentic_ai"
+      ],
+      "ui_view_permission_groups": [
+        "architect_edit"
+      ],
+      "api_permission_groups": [
+        "projectmngt_edit",
+        "workspace_view",
+        "dashboard_view"
+      ]
+    },
+    {
+      "role": "platform_admin",
+      "modules": [
+        "gen_ai_studio",
+        "infra_hub",
+        "gen_bi",
+        "ai_governance",
+        "ai_workbench",
+        "data_studio"
+      ],
+      "ui_view_permission_groups": [
+        "business",
+        "admin"
+      ],
+      "api_permission_groups": [
+        "project_edit",
+        "workspace_edit",
+        "projectmngt_edit",
+        "dashboard_view",
+        "dashboard_metrics_view"
+      ]
+    },
+    {
+      "role": "auditor",
+      "modules": [
+        "infra_hub",
+        "gen_bi",
+        "ai_governance",
+        "verity",
+        "agentic_ai"
+      ],
+      "ui_view_permission_groups": [
+        "project"
+      ],
+      "api_permission_groups": [
+        "dashboard_view",
+        "workspace_view",
+        "dashboard_metrics_view",
+        "projectmngt_view"
+      ]
+    },
+    {
+      "role": "super_admin",
+      "modules": [
+        "gen_bi",
+        "ai_workbench",
+        "data_studio",
+        "ai_governance"
+      ],
+      "ui_view_permission_groups": [
+        "project",
+        "business",
+        "admin"
+      ],
+      "api_permission_groups": [
+        "workspace_edit",
+        "project_edit"
+      ]
+    }
+  ]
+}

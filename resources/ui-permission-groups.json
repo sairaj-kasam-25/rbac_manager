@@ -1,0 +1,127 @@
+{
+  "pipeline_page_view": {
+    "pages": [
+      {
+        "page_name": "pipeline",
+        "sections": [
+          {
+            "section_name": "pipeline_list",
+            "actions": [
+              "view"
+            ]
+          },
+          {
+            "section_name": "pipeline_form",
+            "actions": [
+              "test"
+            ]
+          }
+        ]
+      },
+      {
+        "page_name": "pipeline2",
+        "sections": [
+          {
+            "section_name": "pipeline_list",
+            "actions": [
+              "view"
+            ]
+          },
+          {
+            "section_name": "pipeline_form",
+            "actions": [
+              "test"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "aiservices_view": {
+    "pages": [
+      {
+        "page_name": "aiservices",
+        "sections": [
+          {
+            "section_name": "ai_service",
+            "actions": [
+              "view"
+            ]
+          },
+          {
+            "section_name": "ai_services_list",
+            "actions": [
+              "view_result"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "aiservices_edit": {
+    "pages": [
+      {
+        "page_name": "aiservices",
+        "sections": [
+          {
+            "section_name": "ai_service",
+            "actions": [
+              "view"
+            ]
+          },
+          {
+            "section_name": "ai_services_list",
+            "actions": [
+              "add",
+              "deploy",
+              "undeploy",
+              "delete",
+              "restore",
+              "test",
+              "view_result"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "architect_edit": {
+    "pages": [
+      {
+        "page_name": "architects",
+        "sections": [
+          {
+            "section_name": "architect_list",
+            "actions": [
+              "view"
+            ]
+          },
+          {
+            "section_name": "architects",
+            "actions": [
+              "add",
+              "deploy",
+              "undeploy",
+              "delete"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "aiservices_edit_undeploy": {
+    "pages": [
+      {
+        "page_name": "aiservices",
+        "sections": [
+          {
+            "section_name": "ai_services_list",
+            "actions": [
+              "undeploy"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

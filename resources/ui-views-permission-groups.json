@@ -1,0 +1,16 @@
+{
+  "view_permission_groups": [
+    {
+      "view_name": "admin",
+      "permission_group": ["pipeline_page_view", "aiservices_view"]
+    },
+    {
+      "view_name": "project",
+      "permission_group": ["architect_edit"]
+    },
+    {
+      "view_name": "business",
+      "permission_group": ["aiservices_view"]
+    }
+  ]
+}

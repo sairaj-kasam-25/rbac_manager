@@ -1,0 +1,36 @@
+{
+    "app_access": [
+        {
+            "app_name": "data_studio",
+            "app_title": "Data Studio"
+        },
+        {
+            "app_name": "ai_workbench",
+            "app_title": "AI Workbench"
+        },
+        {
+            "app_name": "gen_ai_studio",
+            "app_title": "Gen AI Studio"
+        },
+        {
+            "app_name": "infra_hub",
+            "app_title": "Infra Hub"
+        },
+        {
+            "app_name": "gen_bi",
+            "app_title": "Gen BI"
+        },
+        {
+            "app_name": "ai_governance",
+            "app_title": "AI Governance"
+        },
+        {
+            "app_name": "verity",
+            "app_title": "Verity"
+        },
+        {
+            "app_name": "agentic_ai",
+            "app_title": "Agentic AI"
+        }
+    ]
+}

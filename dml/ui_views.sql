@@ -1,0 +1,2 @@
+-- DML for ui_views
+-- (Already included in ui_views_permission_groups.sql)

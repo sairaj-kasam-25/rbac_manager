@@ -1,0 +1,44 @@
+{
+  "user_roles": [
+    {
+      "name": "org_admin",
+      "displayname": "Org Admin",
+      "description": "Admin Operations"
+    },
+    {
+      "name": "auditor",
+      "displayname": "Auditor",
+      "description": "Responsible for Audit"
+    },
+    {
+      "name": "platform_admin",
+      "displayname": "Platform Admin",
+      "description": "Responsible for Audit"
+    },
+    {
+      "name": "ai_architect",
+      "displayname": "AI Architect",
+      "description": "Responsible for designing AI architectures"
+    },
+    {
+      "name": "admin",
+      "displayname": "Admin",
+      "description": "Responsible for designing AI architectures"
+    },
+    {
+      "name": "ai_developer",
+      "displayname": "AI Developer",
+      "description": "Responsible for Developing AI stuff"
+    },
+    {
+      "name": "qa",
+      "displayname": "QA",
+      "description": "Responsible for Testing Application"
+    },
+    {
+      "name": "super_admin",
+      "displayname": "Super Admin",
+      "description": "Super admin for all roles and permissions"
+    }
+  ]
+}

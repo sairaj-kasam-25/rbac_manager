@@ -1,0 +1,16 @@
+{
+  "views": [
+    {
+      "view_name": "admin",
+      "displayname": "Admin"
+    },
+    {
+      "view_name": "project",
+      "displayname": "Project"
+    },
+    {
+      "view_name": "business",
+      "displayname": "Business"
+    }
+  ]
+}

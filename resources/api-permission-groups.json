@@ -1,0 +1,75 @@
+{
+  "workspace_edit": [
+    "workspace_authenticate_admin_<email_id>",
+    "workspace_authentication",
+    "workspace_can_delete",
+    "workspace_delete",
+    "workspace_details",
+    "workspace_environment_create",
+    "workspace_environment_delete",
+    "workspace_environment_update",
+    "workspace_full_update",
+    "workspace_list",
+    "workspace_provider_list",
+    "workspace_restore",
+    "workspace_status",
+    "workspace_update",
+    "workspace_validations_full_update"
+  ],
+  "workspace_view": [
+    "workspace_list",
+    "workspace_status",
+    "workspace_details"
+  ],
+  "usermanagement_view": [
+    "usermanagement_user",
+    "usermanagement_role_rbac",
+    "usermanagement_list_roles",
+    "usermanagement_users_list"
+  ],
+  "dashboard_view": [
+    "dashboard_header_projects",
+    "dashboard_workspace_environment_details",
+    "project_details",
+    "dashboard_admin_env_count",
+    "dashboard_piplinetasks_executiontime_avgtime",
+    "dashboard_piplinetasks_executionstatus",
+    "dashboard_workspace_top_used_pipelines",
+    "dashboard_workspace_top_used_ai_services",
+    "dashboard_workspace_hilmetrics",
+    "dashboard_workspace_usermetrics_summary"
+  ],
+  "projectmngt_view": [
+    "project_details",
+    "project_view",
+    "project_environments",
+    "project_users",
+    "project_env_id_envlist"
+  ],
+  "projectmngt_edit": [
+    "project_details",
+    "project_view",
+    "project_environments",
+    "project_users",
+    "project_create",
+    "project_update",
+    "project_delete"
+  ],
+  "dashboard_metrics_view": [
+    "dashboard_metrics_cloudops_network_degradation",
+    "dashboard_metrics_cloudops_idle_instances",
+    "dashboard_metrics_cloudops_blob_availability",
+    "dashboard_metrics_cloudops_application_metrics",
+    "dashboard_metrics_cloudops_storage",
+    "dashboard_metrics_cloudops_rightsized_instances",
+    "dashboard_metrics_cloudops_uptime",
+    "dashboard_metrics_cloudops_orphaned_instances",
+    "dashboard_metrics_cloudops_turn_instances"
+  ],
+  "hil_view": [
+    "HIL_tasks"
+  ],
+  "project_edit": [
+    "project_workspaces"
+  ]
+}

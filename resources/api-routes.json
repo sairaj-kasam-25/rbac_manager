@@ -1,0 +1,503 @@
+{
+    "api-routes": [
+        {
+            "api-projectid": "paas-be",
+            "routes": {
+                "aiservice_action_view2":  "aiservice/action/view",
+                "aiservice_action_view": [
+                    { "path": "aiservice/action/view", "method": "POST", "match": "exact", "condition": null }
+                ],
+                "aiservice_ai_service_logs": [
+                    { "path": "aiservice/ai-service-logs", "method": null, "match": "exact", "condition": null }
+                ],
+                "aiservice_aiservicealert_logs": [
+                    { "path": "aiservice/aiservicealert/logs", "method": null, "match": "exact", "condition": null }
+                ],
+                "aiservice_consolelogs": [
+                    { "path": "aiservice/consolelogs", "method": null, "match": "exact", "condition": null }
+                ],
+                "aiservice_create": [
+                    { "path": "aiservice/create", "method": null, "match": "exact", "condition": null }
+                ],
+                "aiservice_delete": [
+                    { "path": "aiservice/delete", "method": null, "match": "exact", "condition": null }
+                ],
+                "aiservice_deploy": [
+                    { "path": "aiservice/deploy", "method": null, "match": "exact", "condition": null }
+                ],
+                "aiservice_healthcheck": [
+                    { "path": "aiservice/healthcheck", "method": null, "match": "exact", "condition": null }
+                ],
+                "aiservice_input_json": [
+                    { "path": "aiservice/input_json", "method": null, "match": "exact", "condition": null }
+                ],
+                "aiservice_list_artifacts": [
+                    { "path": "aiservice/list/artifacts", "method": null, "match": "exact", "condition": null }
+                ],
+                "aiservice_list": [
+                    { "path": "aiservice/list", "method": null, "match": "exact", "condition": null }
+                ],
+                "aiservice_logdetails_header": [
+                    { "path": "aiservice/logdetails/header", "method": null, "match": "exact", "condition": null }
+                ],
+                "aiservice_logs_activity": [
+                    { "path": "aiservice/logs/activity", "method": null, "match": "exact", "condition": null }
+                ],
+                "aiservice_logs_create": [
+                    { "path": "aiservice/logs/create", "method": null, "match": "exact", "condition": null }
+                ],
+                "aiservice_logs_health": [
+                    { "path": "aiservice/logs/health", "method": null, "match": "exact", "condition": null }
+                ],
+                "aiservice_logs_infra": [
+                    { "path": "aiservice/logs/infra", "method": null, "match": "exact", "condition": null }
+                ],
+                "aiservice_modules": [
+                    { "path": "aiservice/modules", "method": null, "match": "exact", "condition": null }
+                ],
+                "aiservice_restore": [
+                    { "path": "aiservice/restore", "method": null, "match": "exact", "condition": null }
+                ],
+                "aiservice_service_details": [
+                    { "path": "aiservice/service-details", "method": null, "match": "exact", "condition": null }
+                ],
+                "aiservice_test": [
+                    { "path": "aiservice/test", "method": null, "match": "exact", "condition": null }
+                ],
+                "aiservice_undeploy": [
+                    { "path": "aiservice/undeploy", "method": null, "match": "exact", "condition": null }
+                ],
+                "aiservice_update": [
+                    { "path": "aiservice/update", "method": null, "match": "exact", "condition": null }
+                ],
+                "aiservice_version_view": [
+                    { "path": "aiservice/version/view", "method": null, "match": "exact", "condition": null }
+                ],
+                "baseline_active_instances": [
+                    { "path": "baseline/active/instances", "method": null, "match": "exact", "condition": null }
+                ],
+                "baseline_active_schedules": [
+                    { "path": "baseline/active/schedules", "method": null, "match": "exact", "condition": null }
+                ],
+                "baseline_create": [
+                    { "path": "baseline/create", "method": null, "match": "exact", "condition": null }
+                ],
+                "baseline_delete": [
+                    { "path": "baseline/delete", "method": null, "match": "exact", "condition": null }
+                ],
+                "baseline_list_environments": [
+                    { "path": "baseline/list/environments", "method": null, "match": "exact", "condition": null }
+                ],
+                "baseline_list": [
+                    { "path": "baseline/list", "method": null, "match": "exact", "condition": null }
+                ],
+                "baseline_logs_activity": [
+                    { "path": "baseline/logs/activity", "method": null, "match": "exact", "condition": null }
+                ],
+                "baseline_publish": [
+                    { "path": "baseline/publish", "method": null, "match": "exact", "condition": null }
+                ],
+                "baseline_published_list": [
+                    { "path": "baseline/published/list", "method": null, "match": "exact", "condition": null }
+                ],
+                "baseline_restore": [
+                    { "path": "baseline/restore", "method": null, "match": "exact", "condition": null }
+                ],
+                "cache_runtimelogs_latest": [
+                    { "path": "cache/runtimelogs/latest", "method": null, "match": "exact", "condition": null }
+                ],
+                "cache_runtimelogs_save": [
+                    { "path": "cache/runtimelogs/save", "method": null, "match": "exact", "condition": null }
+                ],
+                "cruisecontrol_create_schedule": [
+                    { "path": "cruisecontrol/create/schedule", "method": null, "match": "exact", "condition": null }
+                ],
+                "cruisecontrol_execution": [
+                    { "path": "cruisecontrol/execution", "method": null, "match": "exact", "condition": null }
+                ],
+                "cruisecontrol_load_schedule": [
+                    { "path": "cruisecontrol/load/schedule", "method": null, "match": "exact", "condition": null }
+                ],
+                "cruisecontrol_pipelineslist": [
+                    { "path": "cruisecontrol/pipelineslist", "method": null, "match": "exact", "condition": null }
+                ],
+                "cruisecontrol_schedule_update": [
+                    { "path": "cruisecontrol/schedule/update", "method": null, "match": "exact", "condition": null }
+                ],
+                "cruisecontrol_schedulecancel": [
+                    { "path": "cruisecontrol/schedulecancel", "method": null, "match": "exact", "condition": null }
+                ],
+                "cruisecontrol_schedules": [
+                    { "path": "cruisecontrol/schedules", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_admin_env_count": [
+                    { "path": "dashboard/admin/env/count", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_aiservices_metrics": [
+                    { "path": "dashboard/aiservices/metrics", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_business_dashboard_data": [
+                    { "path": "dashboard/business_dashboard_data", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_business_header_summary": [
+                    { "path": "dashboard/business/header/summary", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_business_latency_metrics": [
+                    { "path": "dashboard/business/latency/metrics", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_business_throughput_ai_processing": [
+                    { "path": "dashboard/business/throughput/ai/processing", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_business_throughput_aiservices_count": [
+                    { "path": "dashboard/business/throughput/aiservices/count", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_business_throughput_pipeline_count": [
+                    { "path": "dashboard/business/throughput/pipeline/count", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_header_projects": [
+                    { "path": "dashboard/header/projects", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_metrics_cloudops_application_metrics": [
+                    { "path": "dashboard_metrics/cloudops/application/metrics", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_metrics_cloudops_blob_availability": [
+                    { "path": "dashboard_metrics/cloudops/blob/availability", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_metrics_cloudops_idle_instances": [
+                    { "path": "dashboard_metrics/cloudops/idle/instances", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_metrics_cloudops_network_degradation": [
+                    { "path": "dashboard_metrics/cloudops/network/degradation", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_metrics_cloudops_orphaned_instances": [
+                    { "path": "dashboard_metrics/cloudops/orphaned/instances", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_metrics_cloudops_rightsized_instances": [
+                    { "path": "dashboard_metrics/cloudops/rightsized/instances", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_metrics_cloudops_storage": [
+                    { "path": "dashboard_metrics/cloudops/storage", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_metrics_cloudops_turn_instances": [
+                    { "path": "dashboard_metrics/cloudops/turn_instances", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_metrics_cloudops_uptime": [
+                    { "path": "dashboard_metrics/cloudops/uptime", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_metrics_finops_consumption_service": [
+                    { "path": "dashboard_metrics/finops/consumption/service", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_metrics_finops_consumption": [
+                    { "path": "dashboard_metrics/finops/consumption", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_metrics_finops_cost_consumption": [
+                    { "path": "dashboard_metrics/finops/cost_consumption", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_metrics_finops_cost_subscription": [
+                    { "path": "dashboard_metrics/finops/cost/subscription", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_metrics_finops_impact": [
+                    { "path": "dashboard_metrics/finops/impact", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_metrics_finops_recommendations": [
+                    { "path": "dashboard_metrics/finops/recommendations", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_metrics_secops_overall_health": [
+                    { "path": "dashboard_metrics/secops/overall/health", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_metrics_secops_recommendations": [
+                    { "path": "dashboard_metrics/secops/recommendations", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_metrics_secops_subscription_score": [
+                    { "path": "dashboard_metrics/secops/subscription/score", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_metrics_secops_topthreat": [
+                    { "path": "dashboard_metrics/secops/topthreat", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_metrics_secops_vulnerability_count": [
+                    { "path": "dashboard_metrics/secops/vulnerability_count", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_pipeline_dashboard": [
+                    { "path": "dashboard/pipeline/dashboard", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_piplinetasks_executionstatus": [
+                    { "path": "dashboard/piplinetasks/executionstatus", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_piplinetasks_executiontime_avgtime": [
+                    { "path": "dashboard/piplinetasks/executiontime/avgtime", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_project_pipeline_executiontime_avgtime": [
+                    { "path": "dashboard/project/pipeline/executiontime/avgtime", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_project_pipelines_details": [
+                    { "path": "dashboard/project/pipelines/details", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_project_pipelines_topused": [
+                    { "path": "dashboard/project/pipelines/topused", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_project_pipelinetasks_executionstatus": [
+                    { "path": "dashboard/project/pipelinetasks/executionstatus", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_projects_user": [
+                    { "path": "dashboard/projects/user", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_workspace_details": [
+                    { "path": "dashboard/workspace/details", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_workspace_environment_details": [
+                    { "path": "dashboard/workspace/environment/details", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_workspace_hilmetrics": [
+                    { "path": "dashboard/workspace/hilmetrics", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_workspace_projects_topused_aiservices": [
+                    { "path": "dashboard/workspace/projects/topused/aiservices", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_workspace_top_used_ai_services": [
+                    { "path": "dashboard/workspace/top_used_ai_services", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_workspace_top_used_pipelines": [
+                    { "path": "dashboard/workspace/top_used_pipelines", "method": null, "match": "exact", "condition": null }
+                ],
+                "dashboard_workspace_usermetrics_summary": [
+                    { "path": "dashboard/workspace/usermetrics/summary", "method": null, "match": "exact", "condition": null }
+                ],
+                "governance_assessment_pipelines_details": [
+                    { "path": "governance/assessment/pipelines/details", "method": null, "match": "exact", "condition": null }
+                ],
+                "governance_assessment_pipelines_list": [
+                    { "path": "governance/assessment/pipelines/list", "method": null, "match": "exact", "condition": null }
+                ],
+                "healthcheck_": [
+                    { "path": "healthcheck/", "method": null, "match": "exact", "condition": null }
+                ],
+                "healthcheck_database": [
+                    { "path": "healthcheck/database", "method": null, "match": "exact", "condition": null }
+                ],
+                "healthcheck_livestatus": [
+                    { "path": "healthcheck/livestatus", "method": null, "match": "exact", "condition": null }
+                ],
+                "hiltask_details": [
+                    { "path": "hiltask/details", "method": null, "match": "exact", "condition": null }
+                ],
+                "master_data_types_environments": [
+                    { "path": "master_data/types/environments", "method": null, "match": "exact", "condition": null }
+                ],
+                "model_foundry_compute_platforms_list": [
+                    { "path": "model_foundry/compute_platforms/list", "method": null, "match": "exact", "condition": null }
+                ],
+                "model_foundry_computes_details": [
+                    { "path": "model_foundry/computes/details", "method": null, "match": "exact", "condition": null }
+                ],
+                "model_foundry_platform_details": [
+                    { "path": "model_foundry/platform/details", "method": null, "match": "exact", "condition": null }
+                ],
+                "myreviews_approve": [
+                    { "path": "myreviews/approve", "method": null, "match": "exact", "condition": null }
+                ],
+                "myreviews_baseline_details": [
+                    { "path": "myreviews/baseline/details", "method": null, "match": "exact", "condition": null }
+                ],
+                "myreviews_baseline_publish_details": [
+                    { "path": "myreviews/baseline/publish/details", "method": null, "match": "exact", "condition": null }
+                ],
+                "myreviews_reject": [
+                    { "path": "myreviews/reject", "method": null, "match": "exact", "condition": null }
+                ],
+                "myreviews_requests": [
+                    { "path": "myreviews/requests", "method": null, "match": "exact", "condition": null }
+                ],
+                "myreviews_reviews": [
+                    { "path": "myreviews/reviews", "method": null, "match": "exact", "condition": null }
+                ],
+                "pipeline_create": [
+                    { "path": "pipeline/create", "method": null, "match": "exact", "condition": null }
+                ],
+                "pipeline_delete": [
+                    { "path": "pipeline/delete", "method": null, "match": "exact", "condition": null }
+                ],
+                "pipeline_details_api_docs": [
+                    { "path": "pipeline_details/api/docs", "method": null, "match": "exact", "condition": null }
+                ],
+                "pipeline_details_api_openapi_json": [
+                    { "path": "pipeline_details/api/openapi.json", "method": null, "match": "exact", "condition": null }
+                ],
+                "pipeline_details": [
+                    { "path": "pipeline/details", "method": null, "match": "exact", "condition": null }
+                ],
+                "pipeline_environments": [
+                    { "path": "pipeline/environments", "method": null, "match": "exact", "condition": null }
+                ],
+                "pipeline_restore": [
+                    { "path": "pipeline/restore", "method": null, "match": "exact", "condition": null }
+                ],
+                "pipeline_update": [
+                    { "path": "pipeline/update", "method": null, "match": "exact", "condition": null }
+                ],
+                "pipeline_users": [
+                    { "path": "pipeline/users", "method": null, "match": "exact", "condition": null }
+                ],
+                "pipeline_view": [
+                    { "path": "pipeline/view", "method": null, "match": "exact", "condition": null }
+                ],
+                "pipeline_workspaces": [
+                    { "path": "pipeline/workspaces", "method": null, "match": "exact", "condition": null }
+                ],
+                "project_workspaces": [
+                    { "path": "project/workspaces", "method": null, "match": "exact", "condition": null }
+                ],
+                "project_environments": [
+                    { "path": "project/environments", "method": null, "match": "exact", "condition": null }
+                ],
+                "project_details": [
+                    { "path": "project/details", "method": null, "match": "exact", "condition": null }
+                ],
+                "project_delete": [
+                    {
+                        "path": "project/delete",
+                        "method": null,
+                        "match": "exact",
+                        "condition": { "op": "eq", "attr": "user.role", "value": "admin" }
+                    }
+                ],
+                "project_restore": [
+                    { "path": "project/restore", "method": null, "match": "exact", "condition": null }
+                ],
+                "project_view": [
+                    { "path": "project/view", "method": null, "match": "exact", "condition": null }
+                ],
+                "project_users": [
+                    { "path": "project/users", "method": null, "match": "exact", "condition": null }
+                ],
+                "project_create": [
+                    { "path": "project/create", "method": null, "match": "exact", "condition": null }
+                ],
+                "project_update": [
+                    { "path": "project/update", "method": null, "match": "exact", "condition": null }
+                ],
+                "project_env_id_envlist": [
+                    { "path": "project_env_id/envlist", "method": null, "match": "exact", "condition": null }
+                ],
+                "setup-manager_snapshot_logs": [
+                    { "path": "setup-manager/snapshot/logs", "method": null, "match": "exact", "condition": null }
+                ],
+                "usermanagement_create": [
+                    { "path": "usermanagement/create", "method": null, "match": "exact", "condition": null }
+                ],
+                "usermanagement_list_roles": [
+                    { "path": "usermanagement/list_roles", "method": null, "match": "exact", "condition": null }
+                ],
+                "usermanagement_update": [
+                    { "path": "usermanagement/update", "method": null, "match": "exact", "condition": null }
+                ],
+                "usermanagement_user": [
+                    { "path": "usermanagement/user", "method": null, "match": "exact", "condition": null }
+                ],
+                "usermanagement_view": [
+                    { "path": "usermanagement/view", "method": null, "match": "exact", "condition": null }
+                ],
+                "usermanagement_workspace_user_restore": [
+                    { "path": "usermanagement/workspace/user/restore", "method": null, "match": "exact", "condition": null }
+                ],
+                "usermanagement_workspace_user_update": [
+                    { "path": "usermanagement/workspace/user/update", "method": null, "match": "exact", "condition": null }
+                ],
+                "usermanagement_workspace_users": [
+                    { "path": "usermanagement/workspace/users", "method": null, "match": "exact", "condition": null }
+                ],
+                "workspace_add": [
+                    { "path": "workspace/add", "method": null, "match": "exact", "condition": null }
+                ],
+                "workspace_authenticate_admin_<email_id>": [
+                    { "path": "workspace/authenticate/admin/<email_id>", "method": null, "match": "exact", "condition": null }
+                ],
+                "workspace_authentication": [
+                    { "path": "workspace/authentication", "method": null, "match": "exact", "condition": null }
+                ],
+                "workspace_can_delete": [
+                    { "path": "workspace/can_delete", "method": null, "match": "exact", "condition": null }
+                ],
+                "workspace_delete": [
+                    { "path": "workspace/delete", "method": null, "match": "exact", "condition": null }
+                ],
+                "workspace_details": [
+                    { "path": "workspace/details", "method": null, "match": "exact", "condition": null }
+                ],
+                "workspace_environment_create": [
+                    { "path": "workspace/environment/create", "method": null, "match": "exact", "condition": null }
+                ],
+                "workspace_environment_delete": [
+                    { "path": "workspace/environment/delete", "method": null, "match": "exact", "condition": null }
+                ],
+                "workspace_environment_update": [
+                    { "path": "workspace/environment/update", "method": null, "match": "exact", "condition": null }
+                ],
+                "workspace_full_update": [
+                    { "path": "workspace/full_update", "method": null, "match": "exact", "condition": null }
+                ],
+                "workspace_list": [
+                    { "path": "workspace/list", "method": null, "match": "exact", "condition": null }
+                ],
+                "workspace_provider_list": [
+                    { "path": "workspace/provider_list", "method": null, "match": "exact", "condition": null }
+                ],
+                "workspace_restore": [
+                    { "path": "workspace/restore", "method": null, "match": "exact", "condition": null }
+                ],
+                "workspace_status": [
+                    { "path": "workspace/status", "method": null, "match": "exact", "condition": null }
+                ],
+                "workspace_update": [
+                    { "path": "workspace/update", "method": null, "match": "exact", "condition": null }
+                ],
+                "workspace_validations_full_update": [
+                    { "path": "workspace/validations/full_update", "method": null, "match": "exact", "condition": null }
+                ]
+            }
+        },
+        {
+            "api-projectid": "infra-be",
+            "routes": {
+                "bi_create_report": [
+                    { "path": "bi/create/report", "method": null, "match": "exact", "condition": null }
+                ],
+                "bi_create_workspace": [
+                    { "path": "bi/create/workspace", "method": null, "match": "exact", "condition": null }
+                ],
+                "bi_delete_report": [
+                    { "path": "bi/delete/report", "method": null, "match": "exact", "condition": null }
+                ],
+                "bi_delete_workspace": [
+                    { "path": "bi/delete/workspace", "method": null, "match": "exact", "condition": null }
+                ],
+                "bi_list_reports": [
+                    { "path": "bi/list/reports", "method": null, "match": "exact", "condition": null }
+                ],
+                "bi_list_workspaces": [
+                    { "path": "bi/list/workspaces", "method": null, "match": "exact", "condition": null }
+                ],
+                "bi_report_details": [
+                    { "path": "bi/report/details", "method": null, "match": "exact", "condition": null }
+                ],
+                "bi_restore_report": [
+                    { "path": "bi/restore/report", "method": null, "match": "exact", "condition": null }
+                ],
+                "bi_restore_workspace": [
+                    { "path": "bi/restore/workspace", "method": null, "match": "exact", "condition": null }
+                ],
+                "bi_update_report": [
+                    { "path": "bi/update/report", "method": null, "match": "exact", "condition": null }
+                ],
+                "bi_update_workspace": [
+                    { "path": "bi/update/workspace", "method": null, "match": "exact", "condition": null }
+                ],
+                "bi_view_report": [
+                    { "path": "bi/view/report", "method": null, "match": "exact", "condition": null }
+                ],
+                "bi_view_workspace": [
+                    { "path": "bi/view/workspace", "method": null, "match": "exact", "condition": null }
+                ]
+            }
+        }
+    ]
+}

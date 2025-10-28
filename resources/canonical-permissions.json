@@ -1,0 +1,291 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generated_by": "generate_canonical.py",
+    "generated_at": "2025-10-08T15:52:31.692939Z"
+  },
+  "permissions": {
+    "HIL_tasks": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "dashboard_admin_env_count": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "dashboard_header_projects": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "dashboard_metrics_cloudops_application_metrics": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "dashboard_metrics_cloudops_blob_availability": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "dashboard_metrics_cloudops_idle_instances": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "dashboard_metrics_cloudops_network_degradation": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "dashboard_metrics_cloudops_orphaned_instances": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "dashboard_metrics_cloudops_rightsized_instances": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "dashboard_metrics_cloudops_storage": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "dashboard_metrics_cloudops_turn_instances": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "dashboard_metrics_cloudops_uptime": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "dashboard_piplinetasks_executionstatus": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "dashboard_piplinetasks_executiontime_avgtime": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "dashboard_workspace_environment_details": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "dashboard_workspace_hilmetrics": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "dashboard_workspace_top_used_ai_services": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "dashboard_workspace_top_used_pipelines": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "dashboard_workspace_usermetrics_summary": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "project_create": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "project_delete": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "project_details": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "project_env_id_envlist": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "project_environments": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "project_update": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "project_users": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "project_view": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "project_workspaces": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "usermanagement_list_roles": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "usermanagement_role_rbac": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "usermanagement_user": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "usermanagement_users_list": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "workspace_authenticate_admin_<email_id>": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "workspace_authentication": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "workspace_can_delete": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "workspace_delete": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "workspace_details": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "workspace_environment_create": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "workspace_environment_delete": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "workspace_environment_update": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "workspace_full_update": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "workspace_list": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "workspace_provider_list": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "workspace_restore": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "workspace_status": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "workspace_update": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    },
+    "workspace_validations_full_update": {
+      "description": "",
+      "api_routes": [],
+      "modules": [],
+      "ui": []
+    }
+  }
+}

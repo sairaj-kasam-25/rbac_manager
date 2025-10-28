@@ -1,0 +1,176 @@
+{
+  "pages": [
+    {
+      "page_name": "pipeline",
+      "display_name": "Pipeline Management",
+      "route_name": "/project/pipeline/form",
+      "sections": [
+        {
+          "section_name": "pipeline_list",
+          "actions": [
+            {
+              "name": "btncreate",
+              "condition": null,
+              "permission_group": null
+            }
+          ]
+        },
+        {
+          "section_name": "pipeline_form",
+          "actions": [
+            {
+              "name": "create",
+              "condition": null
+            },
+            {
+              "name": "test",
+              "condition": {
+                "op": "in",
+                "attr": "user.groups",
+                "value": [
+                  "qa",
+                  "dev"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_name": "pipeline2",
+      "display_name": "Pipeline Management2",
+      "route_name": "/project/pipeline/form2",
+      "sections": [
+        {
+          "section_name": "pipeline_list2",
+          "actions": [
+            {
+              "name": "create",
+              "condition": null
+            },
+            {
+              "name": "delete",
+              "condition": null
+            },
+            {
+              "name": "view",
+              "condition": null
+            }
+          ]
+        },
+        {
+          "section_name": "pipeline_form2",
+          "actions": [
+            {
+              "name": "create",
+              "condition": null
+            },
+            {
+              "name": "test",
+              "condition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_name": "aiservices",
+      "display_name": "AI Services",
+      "route_name": "apps/module/ai_services",
+      "sections": [
+        {
+          "section_name": "ai_service",
+          "actions": [
+            {
+              "name": "view",
+              "condition": null
+            }
+          ]
+        },
+        {
+          "section_name": "ai_services_list",
+          "actions": [
+            {
+              "name": "add",
+              "condition": null
+            },
+            {
+              "name": "deploy",
+              "condition": null
+            },
+            {
+              "name": "undeploy",
+              "condition": null
+            },
+            {
+              "name": "delete",
+              "condition": null
+            },
+            {
+              "name": "restore",
+              "condition": null
+            },
+            {
+              "name": "test",
+              "condition": null
+            },
+            {
+              "name": "view_result",
+              "condition": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_name": "architects",
+      "display_name": "AI Architects",
+      "route_name": "apps/module/ai_architects",
+      "sections": [
+        {
+          "section_name": "architect_list",
+          "actions": [
+            {
+              "name": "view",
+              "condition": null
+            }
+          ]
+        },
+        {
+          "section_name": "architects",
+          "actions": [
+            {
+              "name": "add",
+              "condition": null
+            },
+            {
+              "name": "deploy",
+              "condition": null
+            },
+            {
+              "name": "undeploy",
+              "condition": null
+            },
+            {
+              "name": "delete",
+              "condition": null
+            },
+            {
+              "name": "restore",
+              "condition": null
+            },
+            {
+              "name": "test",
+              "condition": null
+            },
+            {
+              "name": "view_result",
+              "condition": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
